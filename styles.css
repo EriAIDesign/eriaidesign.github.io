@@ -446,6 +446,14 @@ footer .sig {
   font-size: 14px;
 }
 
+.support-faq dt {
+  font-weight: 700;
+}
+
+.support-faq dd + dt {
+  margin-top: 14px;
+}
+
 .language-nav {
   display: flex;
   flex-wrap: wrap;
