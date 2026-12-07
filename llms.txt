@@ -2,11 +2,17 @@
 
 > Finds what is hard to use in an app or a product, and proposes the fix, in about 3 minutes.
 
-Eri is a UX/UI designer & indie app maker. The apps linked below are tools she designed and built solo, with AI. Freelance since 2012. Eight apps shipped.
+Eri is a UX/UI designer who builds her own apps with AI. Each app started from a problem she had herself, and she designed and shipped it solo.
+
+alternate_name: EriAIDesign
+role: UX/UI designer & indie app maker
+apps_shipped: 8
+location: Japan (JST)
+work_language: Japanese
+availability: from 2027-01, fully remote, short hours preferred
+contact: https://x.com/EriAIDesign
 
 https://eriaidesign.github.io/ is the site for those app pages, and for the support and privacy pages that App Store listings link to.
-
-availability: from 2027-01, fully remote, short hours preferred
 
 The portfolio states the same facts, including JSON-LD (Person and SoftwareApplication) and the AI view of the language switch.
 
@@ -24,6 +30,8 @@ The portfolio states the same facts, including JSON-LD (Person and SoftwareAppli
 - User flows
 - Design systems
 - Accessibility: contrast, tap targets, screen readers
+- Turning design judgment into specs and review rules an AI agent can follow
+- Restructuring a product's information so AI tools can read and work with it
 - Building with AI coding tools, from the idea through the App Store
 
 ## Apps
