@@ -12,6 +12,8 @@ Eriが作ったアプリや道具をまとめる、GitHub Pages向けの静的�
 - `support/` — アプリごとのサポートページ
 - `graphooo/index.html` — Graphoooのサポート（日英併記、`/graphooo/`）
 - `graphooo/privacy/index.html` — Graphoooのプライバシーポリシー（日英併記、`/graphooo/privacy/`）
+- `denki-no-kobako/index.html` — でんきの小箱のサポート（日英併記、`/denki-no-kobako/`）
+- `denki-no-kobako/privacy/index.html` — でんきの小箱のプライバシーポリシー（`/denki-no-kobako/privacy/`）
 - `assets/` — favicon、Apple Touch Icon、OGP画像
 
 ## アプリを追加する
@@ -23,6 +25,8 @@ Eriが作ったアプリや道具をまとめる、GitHub Pages向けの静的�
 
 未確定URLに `#` や推測したURLは入れず、`todo-link` と `TODO` コメントを残す。
 
-Graphoooは2026年10月16日時点で審査提出予定のため「まもなく」に掲載。Apple IDは `6819986413`、ストアURLは `https://apps.apple.com/app/id6819986413`。公開確認後は該当の `article.product` を「公開中」へ移し、タグの「準備中」を外して、コメント内に用意したストアリンクを有効化する。アイコンは現在「G」のフォールバックを使用。サポートとポリシーは上記の `graphooo/` 配下で独立して管理する。
+アプリ一覧は jenifactory.net/apps/ を正とし、掲載するアプリ・並び順・困りごとと説明の文言をそれに合わせる（2026年12月11日時点で公開中の8本）。準備中のアプリが無い間は「まもなく」セクションを置かない。
+
+Graphooo、Tametoko、でんきの小箱のサポートとポリシーは、このリポジトリの `graphooo/`、`support/`・`privacy/`、`denki-no-kobako/` 配下で管理する。App Storeに登録したプライバシーポリシーのURLがここを指しているため、これらのパスは動かさない。
 
 現在、「そのほか」にはEri名義のnoteのみ掲載している。ハンドルネームで公開している制作物や、掲載品質を確認中の制作物は含めない。
